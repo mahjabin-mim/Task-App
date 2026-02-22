@@ -1,0 +1,157 @@
+/* style.css */
+
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Header */
+h1 {
+    color: #4a90e2;
+    margin-bottom: 20px;
+}
+
+/* Input area */
+.input-area {
+    margin-bottom: 15px;
+}
+
+#taskInput {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+#taskInput:focus {
+    border-color: #4a90e2;
+}
+
+#addBtn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#addBtn:hover {
+    background: #357abd;
+}
+
+/* Task count */
+.task-count {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Task container (CSS Grid: 3 columns per row) */
+.task-container {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+    gap: 20px;                              /* space between cards */
+    justify-items: center;                  /* center cards horizontally */
+}
+
+/* Individual task card */
+.task-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;                 /* takes full grid column width */
+    max-width: 300px;            /* optional max width */
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Task text */
+.task-text {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Time info */
+.task-time {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Remaining time badge */
+.task-remaining {
+    font-weight: bold;
+    background-color: #4a90e2;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Buttons */
+.task-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.edit-btn {
+    background: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: background 0.3s;
+}
+
+.edit-btn:hover {
+    background: #e0a800;
+}
+
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: background 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+
+/* Responsive: 2 columns on medium screens */
+@media (max-width: 900px) {
+    .task-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive: 1 column on small screens */
+@media (max-width: 600px) {
+    .task-container {
+        grid-template-columns: 1fr;
+    }
+
+    #taskInput {
+        width: 150px;
+    }
+}
